@@ -1,0 +1,25 @@
+[project]
+name = "diff-video"
+version = "0.1.0"
+description = "Video generation examples using LTX-2 with HuggingFace Diffusers"
+requires-python = ">=3.12"
+dependencies = [
+    "diffusers @ git+https://github.com/huggingface/diffusers.git@main",
+    "torch>=2.7",
+    "transformers",
+    "accelerate",
+    "sentencepiece",
+    "protobuf",
+    "imageio[ffmpeg]",
+    "pillow",
+    "av",
+    "python-dotenv",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }

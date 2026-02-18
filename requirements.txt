@@ -1,3 +1,4 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
 diffusers @ git+https://github.com/huggingface/diffusers.git@main
 torch>=2.7
 transformers
@@ -6,3 +7,5 @@ sentencepiece
 protobuf
 imageio[ffmpeg]
 pillow
+av
+python-dotenv
