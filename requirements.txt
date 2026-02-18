@@ -1,0 +1,8 @@
+diffusers @ git+https://github.com/huggingface/diffusers.git@main
+torch>=2.7
+transformers
+accelerate
+sentencepiece
+protobuf
+imageio[ffmpeg]
+pillow
